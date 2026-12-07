@@ -1,2 +1,2 @@
-# DAILY Social Posts (Week Ahead starting 2026-11-30)
+# DAILY Social Posts (Week Ahead starting 2026-12-07)
 
